@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="expected_duration" table="x_1877527_visito_0_visitor_request" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>expected_duration</element>
+            <name>x_1877527_visito_0_visitor_request</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-16 04:43:21</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>expected_duration</sys_name>
+            <sys_package display_value="Visitor Management System" source="x_1877527_visito_0">8ad4e6e4c32dc71413e8d60d050131e6</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+            <sys_update_name>sys_choice_x_1877527_visito_0_visitor_request_expected_duration</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-16 04:43:21</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>expected_duration</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>30 Minutes</label>
+            <language>en</language>
+            <name>x_1877527_visito_0_visitor_request</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-16 04:43:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-16 04:43:21</sys_updated_on>
+            <value>minutes</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>expected_duration</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>1 Hour</label>
+            <language>en</language>
+            <name>x_1877527_visito_0_visitor_request</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-16 04:43:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-16 04:43:21</sys_updated_on>
+            <value>hour</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>expected_duration</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>2 Hours</label>
+            <language>en</language>
+            <name>x_1877527_visito_0_visitor_request</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-16 04:43:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-16 04:43:21</sys_updated_on>
+            <value>hours</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>expected_duration</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Full Day</label>
+            <language>en</language>
+            <name>x_1877527_visito_0_visitor_request</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-16 04:43:21</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-16 04:43:21</sys_updated_on>
+            <value>full_day</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

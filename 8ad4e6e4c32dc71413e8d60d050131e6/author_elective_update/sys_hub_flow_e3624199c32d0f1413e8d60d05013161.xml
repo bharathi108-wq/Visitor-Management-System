@@ -1,0 +1,936 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="DELETE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=90499000,viewActivatedIn=diagramming</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>This flow sends visitor requests for approval and updates the request status based on approval or rejection.</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>visitor_approval_process</internal_name>
+        <label_cache>[{"name":"Created_1.current.status","label":"Trigger - Record Created➛Visitor Request Record➛Status","reference":"","reference_display":"Status","type":"choice","base_type":"choice","parent_table_name":"x_1877527_visito_0_visitor_request","column_name":"status","choices":[{"label":"-- None --","used":false,"image":"","reference":false,"rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"label":"Pending","image":"","reference":false,"rawLabel":"Pending","selected":false,"missing":false,"value":"pending","parameters":{"name":"x_1877527_visito_0_visitor_request","dependent_values":[""]}},{"used":false,"label":"Approved","image":"","reference":false,"rawLabel":"Approved","selected":false,"missing":false,"value":"approved","parameters":{"name":"x_1877527_visito_0_visitor_request","dependent_values":[""]}},{"used":false,"label":"Rejected","image":"","reference":false,"rawLabel":"Rejected","selected":false,"missing":false,"value":"rejected","parameters":{"name":"x_1877527_visito_0_visitor_request","dependent_values":[""]}},{"used":false,"label":"Checked-in","image":"","reference":false,"rawLabel":"Checked-in","selected":false,"missing":false,"value":"checked_in","parameters":{"name":"x_1877527_visito_0_visitor_request","dependent_values":[""]}},{"used":false,"label":"Checked-out","image":"","reference":false,"rawLabel":"Checked-out","selected":false,"missing":false,"value":"checked_out","parameters":{"name":"x_1877527_visito_0_visitor_request","dependent_values":[""]}}],"usedInstances":{"9374c07c-68ef-4a5a-8569-9527ca7169c5":["approval_reason"]}},{"name":"Created_1.current.meeting_with","label":"Trigger - Record Created➛Visitor Request Record➛Meeting With","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1877527_visito_0_visitor_request","column_name":"meeting_with","usedInstances":{}},{"name":"Created_1.current","label":"Trigger - Record Created➛Visitor Request Record","reference":"x_1877527_visito_0_visitor_request","reference_display":"Visitor Request","type":"reference","base_type":"reference","usedInstances":{"9374c07c-68ef-4a5a-8569-9527ca7169c5":["record","approval_reason"],"608f3616-10d8-46da-8701-1ddc3034093b":["record"],"b0558c71-f0a7-4be9-9742-3d250bac0a60":["record",null]},"attributes":{}},{"name":"Created_1.current.visit_date","label":"Trigger - Record Created➛Visitor Request Record➛Visit Date","reference":"","reference_display":"Visit Date","type":"string","base_type":"string","parent_table_name":"x_1877527_visito_0_visitor_request","column_name":"visit_date","usedInstances":{"b0558c71-f0a7-4be9-9742-3d250bac0a60":[null]}},{"name":"Created_1.current.company_name","label":"Trigger - Record Created➛Visitor Request Record➛Company Name","reference":"","reference_display":"Company Name","type":"string","base_type":"string","parent_table_name":"x_1877527_visito_0_visitor_request","column_name":"company_name","usedInstances":{"b0558c71-f0a7-4be9-9742-3d250bac0a60":[null]}},{"name":"Created_1.current.visitor_name","label":"Trigger - Record Created➛Visitor Request Record➛Visitor Name","reference":"","reference_display":"Visitor Name","type":"string","base_type":"string","parent_table_name":"x_1877527_visito_0_visitor_request","column_name":"visitor_name","usedInstances":{"b0558c71-f0a7-4be9-9742-3d250bac0a60":[null]}}]</label_cache>
+        <master_snapshot>375a5559c3ed0f1413e8d60d05013101</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Visitor Approval Process</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>26abdee1c3a5cf1413e8d60d050131e0</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 04:49:07</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e3624199c32d0f1413e8d60d05013161</sys_id>
+        <sys_mod_count>27</sys_mod_count>
+        <sys_name>Visitor Approval Process</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Visitor Management System" source="x_1877527_visito_0">8ad4e6e4c32dc71413e8d60d050131e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_update_name>sys_hub_flow_e3624199c32d0f1413e8d60d05013161</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 15:35:28</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>c1af1c71c3a5035413e8d60d0501317c</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="DELETE" query="documentkey=e3624199c32d0f1413e8d60d05013161"/>
+    <sys_variable_value action="DELETE" query="document_key=e3624199c32d0f1413e8d60d05013161"/>
+    <sys_flow_record_trigger action="DELETE">
+        <active>true</active>
+        <condition table="u_visitor_management">^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 05:57:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>26abdee1c3a5cf1413e8d60d050131e0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 05:57:28</sys_updated_on>
+        <table>u_visitor_management</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="DELETE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>e3624199c32d0f1413e8d60d05013161</identifier>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 05:57:28</sys_created_on>
+        <sys_id>6aabdee1c3a5cf1413e8d60d050131e1</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 05:57:28</sys_updated_on>
+        <trigger display_value="">26abdee1c3a5cf1413e8d60d050131e0</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="DELETE" query="identifier=e3624199c32d0f1413e8d60d05013161^sys_idNOT IN6aabdee1c3a5cf1413e8d60d050131e1"/>
+    <sys_hub_flow_stage action="DELETE" query="flow=e3624199c32d0f1413e8d60d05013161"/>
+    <sys_flow_cat_variable_model action="DELETE" query="id=e3624199c32d0f1413e8d60d05013161^sys_idNOT INa7624199c32d0f1413e8d60d05013165"/>
+    <sys_flow_cat_variable_model action="DELETE">
+        <id>e3624199c32d0f1413e8d60d05013161</id>
+        <name>Visitor Approval Process</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 04:49:07</sys_created_on>
+        <sys_id>a7624199c32d0f1413e8d60d05013165</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 04:49:07</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="DELETE" query="flow_catalog_model=a7624199c32d0f1413e8d60d05013165"/>
+    <sys_hub_flow_input action="DELETE" query="model=e3624199c32d0f1413e8d60d05013161^sys_idNOT IN1eb2011dc32d0f1413e8d60d05013144,ceb2011dc32d0f1413e8d60d05013101"/>
+    <sys_hub_flow_input action="DELETE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Visitor Approval Process">e3624199c32d0f1413e8d60d05013161</model>
+        <model_id>e3624199c32d0f1413e8d60d05013161</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_e3624199c32d0f1413e8d60d05013161</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 04:50:24</sys_created_on>
+        <sys_id>1eb2011dc32d0f1413e8d60d05013144</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 06:27:57</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="DELETE" query="action_input=1eb2011dc32d0f1413e8d60d05013144"/>
+    <sys_hub_flow_input action="DELETE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Visitor Approval Process">e3624199c32d0f1413e8d60d05013161</model>
+        <model_id>e3624199c32d0f1413e8d60d05013161</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_e3624199c32d0f1413e8d60d05013161</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 04:50:23</sys_created_on>
+        <sys_id>ceb2011dc32d0f1413e8d60d05013101</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 06:27:57</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="DELETE" query="action_input=ceb2011dc32d0f1413e8d60d05013101"/>
+    <sys_hub_flow_output action="DELETE" query="model=e3624199c32d0f1413e8d60d05013161"/>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=e3624199c32d0f1413e8d60d05013161"/>
+    <sys_hub_trigger_instance_v2 action="DELETE" query="flow=e3624199c32d0f1413e8d60d05013161^sys_idNOT IN39b2cdd9c32d0f1413e8d60d050131f8"/>
+    <sys_hub_trigger_instance_v2 action="DELETE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Visitor Approval Process">e3624199c32d0f1413e8d60d05013161</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 04:50:22</sys_created_on>
+        <sys_id>39b2cdd9c32d0f1413e8d60d050131f8</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 05:58:38</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VZ227jNhD9FUFPLZACutiRnbdtkkUDbDeo490+BKlAiUObKC16JUqJN9h/L6mbZV0cO1K2zksQkzTnzNGZM6R8/6wz5AHTL/RLHmAqKA/0M50GAsIAsflmDXLKL6YiObdCAUaChxv9giAWwZlOQr6aw2rNkIBykIcYQv3CNIwzPUEshrtNdIPlZnKLAK12ttXzJXLsn+u/5CdMI7nb5uvOoL+kDIcQ6Bf3D2f6GoVyF6FiPNemqApzfo4QBmT4tmlblmFYk5HpndueaWEbgUfkhm2Zt0ATLSRUs4MnAQEGXKbeZCgEhG8Dth1YSoYzLlboKaLfZYCRoTYLgYBMxIdstvzo5pRkw/6SUx9u1ynCdEQgj+Xf8TmLV8HnLBFFJhAUM1GQKUfiSO4Ha4VawRBhrJ7i3ZI/zop4H2mQZpjjZdxHrPyEhAipFwuIFPkrjoFdbbfT5eRiAaFLg3UsFFuPKBCRK7iLMHYrPKqlEtOPNE/3W6xCZIjzzdw0vSw3uSryQ7oWH3xBk0JoP862Cg7jQH7BLZ9HU8cpbSV/n2gk4d4/66TgJt1SzpNP+ZazONC4fHDyj+bHoaRGaBkcuehmhRY5o+QOGPiiIgLyJap++pNGEQ0WFdRl0JSDRswynBSTVqSUxY56Bn8YsoibpCc1MmvFfHQlmyYhHhDLcFQdm4btEdNwjDEi2DYM36pUchNMJ0pRk8SbVPRx9RylYmQHSK9OcQ7eqFbDQTJKdjVYkKAkktvG5TDQzIGgWQpazf7so/yvlGU2fLWrzn2p1WyzKJzX+ibCCZLfwIfa4IEOSBh/lNb7CvfzkP/vIuRxgOt2pPbUaKBtV2i/5Pz9OqATEh7CfgC7K07JA7e0F8JFwWYA97OJ6U1hBIY0PVv6nTeeTj0fWYQ45w5YZs39tjBasb0L13tBbUmbXLscsFU4SZvejvC+HgAbPng0wP4OmAuz1f+yuffhdI9LCFwJNXSZ8rKG4S0YxVDMDVvtjdDJtr77VjyZTP2x6Ti+I28tsuLJCDxkjqwxmjrn9mRcq/gGlH0wRQszP+UuE22iFEiHG3zJpoa915yybCMQQrWj47t0IM+x6XdQFqTSKdVj0VJT4aH2mQe/3WzXaXcgG2B6oR2qXR+CQj1Y7W1heFwsG+cFGfp3Ob4TWp0zO1g5uStVTSTJbq69r1QwmoynxG63GDJts5gtmG6YJ3+8OLBCks5aaztnHCr4pLVuOg8Gr5BwTSbVE8OeI81QpJiDk2K9HSl272NUUYud98jXgH1HLSw9V/TpYyomuJxUzfuKa3JCk0E0SrT8TSJgzdtoYgmSUibPyzKgpqL3de1qF2lCKRX8c4FkJ/BGN5PDWn6AOr1GVZPCsDdgwA4aj+2O8/C0fgNuA/QC3pNvW0dXRdJWZHt713H71vds7V4Vye4q4sC+NGjW7c2pX9at7emlrPs3nn339xYUp99S5vkL1loLSRlx09rdKbv896p9ptVpWfXX1E+uOXGcseW4CY2o4K6R/xO6IXyLIb0h1xzsa7ZAm5ULjjM0n/hoakHHT5OGUTG0gpkaetFC0Db1fZaVcXeIY03+p18j++qTUCapdzNuIh6HKfrZ9eXt7Mr9+8P88o/rmTu7vpvPbi7n11cH6TdP9yMFhvOXGVS9kmvT9cN/LbHSklQfAAA=</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="DELETE" query="flow=e3624199c32d0f1413e8d60d05013161^sys_idNOT IN3f458ae5c3e1cf1413e8d60d0501316b"/>
+    <sys_hub_action_instance_v2 action="DELETE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Visitor Approval Process">e3624199c32d0f1413e8d60d05013161</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 04:19:48</sys_created_on>
+        <sys_id>3f458ae5c3e1cf1413e8d60d0501316b</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 05:57:26</sys_updated_on>
+        <ui_id>b0558c71-f0a7-4be9-9742-3d250bac0a60</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=3f458ae5c3e1cf1413e8d60d0501316b"/>
+    <sys_hub_sub_flow_instance_v2 action="DELETE" query="flow=e3624199c32d0f1413e8d60d05013161"/>
+    <sys_hub_flow_logic_instance_v2 action="DELETE" query="flow=e3624199c32d0f1413e8d60d05013161"/>
+    <sys_hub_pill_compound action="DELETE" query="attached_to=e3624199c32d0f1413e8d60d05013161^sys_idNOT IN2fb64e29c3e1cf1413e8d60d050131df,6fb64e29c3e1cf1413e8d60d050131e0,a3b64e29c3e1cf1413e8d60d050131e1,e7b64e29c3e1cf1413e8d60d050131e1"/>
+    <sys_hub_pill_compound action="DELETE">
+        <attached_to>e3624199c32d0f1413e8d60d05013161</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 04:26:04</sys_created_on>
+        <sys_id>2fb64e29c3e1cf1413e8d60d050131df</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 04:26:04</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>c75424e8-94bb-47bf-9d2f-9ca3c992ddbd</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="DELETE">
+        <attached_to>e3624199c32d0f1413e8d60d05013161</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.company_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 04:26:04</sys_created_on>
+        <sys_id>6fb64e29c3e1cf1413e8d60d050131e0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 04:26:04</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>556fc2b6-80ad-4884-880a-6a6c1b4ca332</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="DELETE">
+        <attached_to>e3624199c32d0f1413e8d60d05013161</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.visit_date}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 04:26:04</sys_created_on>
+        <sys_id>a3b64e29c3e1cf1413e8d60d050131e1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 04:26:04</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>b92e86b1-1b26-443c-b17c-bbcccc3153ea</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="DELETE">
+        <attached_to>e3624199c32d0f1413e8d60d05013161</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.visitor_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 04:26:04</sys_created_on>
+        <sys_id>e7b64e29c3e1cf1413e8d60d050131e1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 04:26:04</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>a3843321-6d16-4e7e-afae-e7da3b44f958</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="DELETE" query="model=e3624199c32d0f1413e8d60d05013161"/>
+    <sys_documentation action="DELETE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_e3624199c32d0f1413e8d60d05013161</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 04:50:24</sys_created_on>
+        <sys_id>1eb2011dc32d0f1413e8d60d0501313f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Visitor Management System" source="x_1877527_visito_0">8ad4e6e4c32dc71413e8d60d050131e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 04:50:24</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="DELETE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_e3624199c32d0f1413e8d60d05013161</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 04:50:24</sys_created_on>
+        <sys_id>5ab2011dc32d0f1413e8d60d0501314b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Visitor Management System" source="x_1877527_visito_0">8ad4e6e4c32dc71413e8d60d050131e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 04:50:24</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="DELETE" query="name=var__m_sys_hub_flow_input_e3624199c32d0f1413e8d60d05013161"/>
+    <sys_choice action="DELETE" query="name=var__m_sys_hub_flow_output_e3624199c32d0f1413e8d60d05013161"/>
+    <sys_hub_flow_snapshot action="DELETE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>This flow sends visitor requests for approval and updates the request status based on approval or rejection.</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>visitor_approval_process</internal_name>
+        <label_cache>[{"name":"Created_1.current.status","label":"Trigger - Record Created➛Visitor Request Record➛Status","reference":"","reference_display":"Status","type":"choice","base_type":"choice","parent_table_name":"x_1877527_visito_0_visitor_request","column_name":"status","choices":[{"label":"-- None --","used":false,"image":"","reference":false,"rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"label":"Pending","image":"","reference":false,"rawLabel":"Pending","selected":false,"missing":false,"value":"pending","parameters":{"name":"x_1877527_visito_0_visitor_request","dependent_values":[""]}},{"used":false,"label":"Approved","image":"","reference":false,"rawLabel":"Approved","selected":false,"missing":false,"value":"approved","parameters":{"name":"x_1877527_visito_0_visitor_request","dependent_values":[""]}},{"used":false,"label":"Rejected","image":"","reference":false,"rawLabel":"Rejected","selected":false,"missing":false,"value":"rejected","parameters":{"name":"x_1877527_visito_0_visitor_request","dependent_values":[""]}},{"used":false,"label":"Checked-in","image":"","reference":false,"rawLabel":"Checked-in","selected":false,"missing":false,"value":"checked_in","parameters":{"name":"x_1877527_visito_0_visitor_request","dependent_values":[""]}},{"used":false,"label":"Checked-out","image":"","reference":false,"rawLabel":"Checked-out","selected":false,"missing":false,"value":"checked_out","parameters":{"name":"x_1877527_visito_0_visitor_request","dependent_values":[""]}}],"usedInstances":{"9374c07c-68ef-4a5a-8569-9527ca7169c5":["approval_reason"]}},{"name":"Created_1.current.meeting_with","label":"Trigger - Record Created➛Visitor Request Record➛Meeting With","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1877527_visito_0_visitor_request","column_name":"meeting_with","usedInstances":{}},{"name":"Created_1.current","label":"Trigger - Record Created➛Visitor Request Record","reference":"x_1877527_visito_0_visitor_request","reference_display":"Visitor Request","type":"reference","base_type":"reference","usedInstances":{"9374c07c-68ef-4a5a-8569-9527ca7169c5":["record","approval_reason"],"608f3616-10d8-46da-8701-1ddc3034093b":["record"],"b0558c71-f0a7-4be9-9742-3d250bac0a60":["record",null]},"attributes":{}},{"name":"Created_1.current.visit_date","label":"Trigger - Record Created➛Visitor Request Record➛Visit Date","reference":"","reference_display":"Visit Date","type":"string","base_type":"string","parent_table_name":"x_1877527_visito_0_visitor_request","column_name":"visit_date","usedInstances":{"b0558c71-f0a7-4be9-9742-3d250bac0a60":[null]}},{"name":"Created_1.current.company_name","label":"Trigger - Record Created➛Visitor Request Record➛Company Name","reference":"","reference_display":"Company Name","type":"string","base_type":"string","parent_table_name":"x_1877527_visito_0_visitor_request","column_name":"company_name","usedInstances":{"b0558c71-f0a7-4be9-9742-3d250bac0a60":[null]}},{"name":"Created_1.current.visitor_name","label":"Trigger - Record Created➛Visitor Request Record➛Visitor Name","reference":"","reference_display":"Visitor Name","type":"string","base_type":"string","parent_table_name":"x_1877527_visito_0_visitor_request","column_name":"visitor_name","usedInstances":{"b0558c71-f0a7-4be9-9742-3d250bac0a60":[null]}}]</label_cache>
+        <master>true</master>
+        <name>Visitor Approval Process</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Visitor Approval Process">e3624199c32d0f1413e8d60d05013161</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 06:33:43</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>375a5559c3ed0f1413e8d60d05013101</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 05:57:28</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="DELETE" query="documentkey=375a5559c3ed0f1413e8d60d05013101"/>
+    <sys_variable_value action="DELETE" query="document_key=375a5559c3ed0f1413e8d60d05013101"/>
+    <sys_hub_flow_stage action="DELETE" query="flow=375a5559c3ed0f1413e8d60d05013101"/>
+    <sys_flow_cat_variable_model action="DELETE" query="id=375a5559c3ed0f1413e8d60d05013101^sys_idNOT IN735a5559c3ed0f1413e8d60d05013103"/>
+    <sys_flow_cat_variable_model action="DELETE">
+        <id>375a5559c3ed0f1413e8d60d05013101</id>
+        <name>Visitor Approval Process</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 06:33:43</sys_created_on>
+        <sys_id>735a5559c3ed0f1413e8d60d05013103</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 06:33:43</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="DELETE" query="flow_catalog_model=735a5559c3ed0f1413e8d60d05013103"/>
+    <sys_hub_flow_input action="DELETE" query="model=375a5559c3ed0f1413e8d60d05013101^sys_idNOT IN735a5559c3ed0f1413e8d60d05013123,ff5a5559c3ed0f1413e8d60d05013104"/>
+    <sys_hub_flow_input action="DELETE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Visitor Approval Process">375a5559c3ed0f1413e8d60d05013101</model>
+        <model_id>375a5559c3ed0f1413e8d60d05013101</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_375a5559c3ed0f1413e8d60d05013101</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 06:33:43</sys_created_on>
+        <sys_id>735a5559c3ed0f1413e8d60d05013123</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 05:57:28</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="DELETE" query="action_input=735a5559c3ed0f1413e8d60d05013123"/>
+    <sys_hub_flow_input action="DELETE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Visitor Approval Process">375a5559c3ed0f1413e8d60d05013101</model>
+        <model_id>375a5559c3ed0f1413e8d60d05013101</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_375a5559c3ed0f1413e8d60d05013101</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 06:33:43</sys_created_on>
+        <sys_id>ff5a5559c3ed0f1413e8d60d05013104</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 05:57:28</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="DELETE" query="action_input=ff5a5559c3ed0f1413e8d60d05013104"/>
+    <sys_hub_flow_output action="DELETE" query="model=375a5559c3ed0f1413e8d60d05013101"/>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=375a5559c3ed0f1413e8d60d05013101"/>
+    <sys_hub_trigger_instance_v2 action="DELETE" query="flow=375a5559c3ed0f1413e8d60d05013101^sys_idNOT IN375a5559c3ed0f1413e8d60d0501313a"/>
+    <sys_hub_trigger_instance_v2 action="DELETE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Visitor Approval Process">375a5559c3ed0f1413e8d60d05013101</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 06:33:43</sys_created_on>
+        <sys_id>375a5559c3ed0f1413e8d60d0501313a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 05:57:28</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPLeACuthxnLdtkkUDbDeo7W0fglSgpKFNlKZciVLWu8i/d6ibZV0cO1a2zosBkdTM4dGZM6QfvuucuMD1K31OXA76QGdCQigIn2/WgMNSDTuCrNTcigifyCDc6FcyjGGg0zBYzWG15kTiYkp4hINB6EOoX5kDPSE8htkmuvMxEr6fhslj6vk0PsdOwiKGcR1MQBawAiFx2mcRBt78ma/K12g7a7wl434IQr96eBzoaxJiBqmyf69NMQXBox6ZWGB4tmlblmFYl0PTvbBd0/JtAoaBAet01CDLFla2+4WvEoQPfklFg7AQiH8v+KZcsUS+M3JW5GvEvmH0S0Oto4DYPcjmykcnJyUb9pYB8+B+LVkgspEMZzYZ8HglPmf4FZ1AScxlQSeOxBHGg7WCrEDkiOhsGTxNi4QfmUh3l0/ywCO8fCJShsyNJUSKcMo4Uu9k3ERBHKbop7fX99Mb568P8+vfbqfO9HY2n95dz29v9Od0X86/sYqYIcyxONl2nksNfGTA1QeMNpGDX3KgR17I1vKDJ1lSCO95sBXzdSB8lrLSELRXTEW7gi52v0/RhtGpaa+SsdD137d/NGWcDR6n24sLQnwgHbp1aUW31Z23QJMtJFR3t0/B+cghEh4axv8k4tyXXqvhVeADv9mG03FysUBVM7GOpWLriQgZOTJwiO87FR7VUsT0kqizvT2/qOAwFviCU36Ppo5T2kr+PrEI4T5gFRbcpCFxnn7KQ05joQX44fBH8+IQqZFa4Wv0boWmmiGmM+DgyYoI6Jeo+vQ7iyImFhXUZdKUg0bOMh2KSSu2lOWOTkz+2GcRN0lPamTWivnoSjZNSl2gljFWdWwatktNY2yMCPVtw/CsSiU3wXSilDVJvElFH1fPUSpGfoD06hTn4I1qNRwko2RXgwUJSiK5bVz3A83sCZqloNXszz7K/0pZZsM3u+rct7Weez/xE4Jv+Ifa4IEOSHnwhNb7CvdziffPIgxi4dftSMXUmNC2K7Sfcv5+7tEJaRDCfgC7K87JA7e0F8IlYtOD+9nUdCcwBANNz0a/c0eTiesRi9LxxRgss+Z+Wxit2N6F672gtqRNrl0O2CqcpE1vR3jfCQAbPng0wNMdMBdmq/9lc+/D6Z6WIByEGjpceVnD8Bac+VDM9VvtjdTJtr5PrXh6OfFG5njsjfHWghVPh+ASc2iNyGR8YV+OahXfgLIPpmxh5ofcZdQtVAHpcIMv2dR5Xc7fUrYRSKna0fFdWuA5Nn2HZEkqnVJ9Fi01lSDUPgfil7vtOm0G2ADTC21f7foQFOrDam8Lww3ksnFewNS/4vhOanXO7GDl7K5UNZEku3s9+UoFw8vRhNrtFkMnbRazBdMN8+yPFwdWSNJZa23njEMFn7TWTefB4BUSrsmkemLYc6TpixSzd1KstyPFPvkYVdRi5z3yNWDfUQtLzxWn9DGVE5yAVs37JtBwQsMkGqNa/k8i+Jq70eQSkFKO52VMqKnsp7p2tYs0oZQK/rFAshN4o5vhsJYfoM6vUdWk0O8NGPwxGY3sjvPwpH4DbgP0At6zb1tHV0XSVmR7e9dxcesxW7tXRbK7ijiwL/W66/bmdNquW9vTS7s+vfHsu7+3oDjTlvL4Hx7wHtFJHwAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="DELETE" query="flow=375a5559c3ed0f1413e8d60d05013101^sys_idNOT IN95c68aa9c3e1cf1413e8d60d05013147"/>
+    <sys_hub_action_instance_v2 action="DELETE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Visitor Approval Process">375a5559c3ed0f1413e8d60d05013101</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 04:26:11</sys_created_on>
+        <sys_id>95c68aa9c3e1cf1413e8d60d05013147</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 04:26:53</sys_updated_on>
+        <ui_id>b0558c71-f0a7-4be9-9742-3d250bac0a60</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=95c68aa9c3e1cf1413e8d60d05013147"/>
+    <sys_hub_sub_flow_instance_v2 action="DELETE" query="flow=375a5559c3ed0f1413e8d60d05013101"/>
+    <sys_hub_flow_logic_instance_v2 action="DELETE" query="flow=375a5559c3ed0f1413e8d60d05013101"/>
+    <sys_hub_pill_compound action="DELETE" query="attached_to=375a5559c3ed0f1413e8d60d05013101^sys_idNOT IN2dc68aa9c3e1cf1413e8d60d05013191,61c68aa9c3e1cf1413e8d60d05013192,a1c68aa9c3e1cf1413e8d60d05013191,e5c68aa9c3e1cf1413e8d60d05013191"/>
+    <sys_hub_pill_compound action="DELETE">
+        <attached_to>375a5559c3ed0f1413e8d60d05013101</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.visit_date}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 04:26:12</sys_created_on>
+        <sys_id>2dc68aa9c3e1cf1413e8d60d05013191</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 04:26:12</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>b92e86b1-1b26-443c-b17c-bbcccc3153ea</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="DELETE">
+        <attached_to>375a5559c3ed0f1413e8d60d05013101</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.visitor_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 04:26:12</sys_created_on>
+        <sys_id>61c68aa9c3e1cf1413e8d60d05013192</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 04:26:12</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>a3843321-6d16-4e7e-afae-e7da3b44f958</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="DELETE">
+        <attached_to>375a5559c3ed0f1413e8d60d05013101</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 04:26:12</sys_created_on>
+        <sys_id>a1c68aa9c3e1cf1413e8d60d05013191</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 04:26:12</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>c75424e8-94bb-47bf-9d2f-9ca3c992ddbd</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="DELETE">
+        <attached_to>375a5559c3ed0f1413e8d60d05013101</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.company_name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 04:26:12</sys_created_on>
+        <sys_id>e5c68aa9c3e1cf1413e8d60d05013191</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 04:26:12</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>556fc2b6-80ad-4884-880a-6a6c1b4ca332</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="DELETE" query="model=375a5559c3ed0f1413e8d60d05013101"/>
+    <sys_documentation action="DELETE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_375a5559c3ed0f1413e8d60d05013101</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 06:33:43</sys_created_on>
+        <sys_id>335a5559c3ed0f1413e8d60d0501312a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Visitor Management System" source="x_1877527_visito_0">8ad4e6e4c32dc71413e8d60d050131e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 06:33:43</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="DELETE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_375a5559c3ed0f1413e8d60d05013101</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 06:33:43</sys_created_on>
+        <sys_id>3f5a5559c3ed0f1413e8d60d05013112</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Visitor Management System" source="x_1877527_visito_0">8ad4e6e4c32dc71413e8d60d050131e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-17 06:33:43</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="DELETE" query="name=var__m_sys_hub_flow_input_375a5559c3ed0f1413e8d60d05013101"/>
+    <sys_choice action="DELETE" query="name=var__m_sys_hub_flow_output_375a5559c3ed0f1413e8d60d05013101"/>
+    <sys_hub_flow action="DELETE">
+        <sys_id>e3624199c32d0f1413e8d60d05013161</sys_id>
+        <latest_snapshot>375a5559c3ed0f1413e8d60d05013101</latest_snapshot>
+        <compiler_build>glide-zurich-07-01-2025__patch6-01-16-2026_02-02-2026_1554.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="DELETE" query="plan_id=e3624199c32d0f1413e8d60d05013161^sys_idNOT IN775a5559c3ed0f1413e8d60d0501315d"/>
+    <sys_flow_trigger_plan action="DELETE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"775a5559c3ed0f1413e8d60d0501315d","name":"plan","plan_signature":null}}</plan>
+        <plan_id>e3624199c32d0f1413e8d60d05013161</plan_id>
+        <snapshot>375a5559c3ed0f1413e8d60d05013101</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-17 06:33:44</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>775a5559c3ed0f1413e8d60d0501315d</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 05:57:28</sys_updated_on>
+        <trigger display_value="">26abdee1c3a5cf1413e8d60d050131e0</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="DELETE" query="plan_id=e3624199c32d0f1413e8d60d05013161"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</application>
+        <file_path/>
+        <instance_id>066f6c0e1bde0290e84d2f8dee4bcb8e</instance_id>
+        <instance_name>dev272632</instance_name>
+        <name>sys_hub_flow_e3624199c32d0f1413e8d60d05013161</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_hub_flow"&gt;&lt;sys_hub_flow action="INSERT_OR_UPDATE"&gt;&lt;access&gt;public&lt;/access&gt;&lt;acls/&gt;&lt;active&gt;false&lt;/active&gt;&lt;annotation/&gt;&lt;attributes&gt;browserActivatedIn=chrome,integrationActivatedIn=integrated,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=90499000,viewActivatedIn=diagramming&lt;/attributes&gt;&lt;authored_on_release_version&gt;28100&lt;/authored_on_release_version&gt;&lt;callable_by_client_api&gt;false&lt;/callable_by_client_api&gt;&lt;category/&gt;&lt;copied_from/&gt;&lt;copied_from_name/&gt;&lt;description&gt;This flow sends visitor requests for approval and updates the request status based on approval or rejection.&lt;/description&gt;&lt;display_name_after_preview/&gt;&lt;flow_priority&gt;MEDIUM&lt;/flow_priority&gt;&lt;generation_source/&gt;&lt;internal_name&gt;visitor_approval_process&lt;/internal_name&gt;&lt;label_cache&gt;[{"name":"Created_1.current.status","label":"Trigger - Record Created➛Visitor Request Record➛Status","reference":"","reference_display":"Status","type":"choice","base_type":"choice","parent_table_name":"x_1877527_visito_0_visitor_request","column_name":"status","choices":[{"label":"-- None --","used":false,"image":"","reference":false,"rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"label":"Pending","image":"","reference":false,"rawLabel":"Pending","selected":false,"missing":false,"value":"pending","parameters":{"name":"x_1877527_visito_0_visitor_request","dependent_values":[""]}},{"used":false,"label":"Approved","image":"","reference":false,"rawLabel":"Approved","selected":false,"missing":false,"value":"approved","parameters":{"name":"x_1877527_visito_0_visitor_request","dependent_values":[""]}},{"used":false,"label":"Rejected","image":"","reference":false,"rawLabel":"Rejected","selected":false,"missing":false,"value":"rejected","parameters":{"name":"x_1877527_visito_0_visitor_request","dependent_values":[""]}},{"used":false,"label":"Checked-in","image":"","reference":false,"rawLabel":"Checked-in","selected":false,"missing":false,"value":"checked_in","parameters":{"name":"x_1877527_visito_0_visitor_request","dependent_values":[""]}},{"used":false,"label":"Checked-out","image":"","reference":false,"rawLabel":"Checked-out","selected":false,"missing":false,"value":"checked_out","parameters":{"name":"x_1877527_visito_0_visitor_request","dependent_values":[""]}}],"usedInstances":{"9374c07c-68ef-4a5a-8569-9527ca7169c5":["approval_reason"]}},{"name":"Created_1.current.meeting_with","label":"Trigger - Record Created➛Visitor Request Record➛Meeting With","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1877527_visito_0_visitor_request","column_name":"meeting_with","usedInstances":{}},{"name":"Created_1.current","label":"Trigger - Record Created➛Visitor Request Record","reference":"x_1877527_visito_0_visitor_request","reference_display":"Visitor Request","type":"reference","base_type":"reference","usedInstances":{"9374c07c-68ef-4a5a-8569-9527ca7169c5":["record","approval_reason"],"608f3616-10d8-46da-8701-1ddc3034093b":["record"],"b0558c71-f0a7-4be9-9742-3d250bac0a60":["record",null]},"attributes":{}},{"name":"Created_1.current.visit_date","label":"Trigger - Record Created➛Visitor Request Record➛Visit Date","reference":"","reference_display":"Visit Date","type":"string","base_type":"string","parent_table_name":"x_1877527_visito_0_visitor_request","column_name":"visit_date","usedInstances":{"b0558c71-f0a7-4be9-9742-3d250bac0a60":[null]}},{"name":"Created_1.current.company_name","label":"Trigger - Record Created➛Visitor Request Record➛Company Name","reference":"","reference_display":"Company Name","type":"string","base_type":"string","parent_table_name":"x_1877527_visito_0_visitor_request","column_name":"company_name","usedInstances":{"b0558c71-f0a7-4be9-9742-3d250bac0a60":[null]}},{"name":"Created_1.current.visitor_name","label":"Trigger - Record Created➛Visitor Request Record➛Visitor Name","reference":"","reference_display":"Visitor Name","type":"string","base_type":"string","parent_table_name":"x_1877527_visito_0_visitor_request","column_name":"visitor_name","usedInstances":{"b0558c71-f0a7-4be9-9742-3d250bac0a60":[null]}}]&lt;/label_cache&gt;&lt;master_snapshot&gt;375a5559c3ed0f1413e8d60d05013101&lt;/master_snapshot&gt;&lt;master_snapshot_digest/&gt;&lt;name&gt;Visitor Approval Process&lt;/name&gt;&lt;natlang/&gt;&lt;outputs/&gt;&lt;pre_compiled&gt;false&lt;/pre_compiled&gt;&lt;remote_trigger_id&gt;26abdee1c3a5cf1413e8d60d050131e0&lt;/remote_trigger_id&gt;&lt;run_as&gt;user&lt;/run_as&gt;&lt;run_with_roles/&gt;&lt;sc_callable&gt;false&lt;/sc_callable&gt;&lt;show_draft_actions&gt;false&lt;/show_draft_actions&gt;&lt;show_triggered_flows&gt;false&lt;/show_triggered_flows&gt;&lt;status&gt;draft&lt;/status&gt;&lt;substatus/&gt;&lt;sys_class_name&gt;sys_hub_flow&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-17 04:49:07&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;e3624199c32d0f1413e8d60d05013161&lt;/sys_id&gt;&lt;sys_mod_count&gt;27&lt;/sys_mod_count&gt;&lt;sys_name&gt;Visitor Approval Process&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Visitor Management System" source="x_1877527_visito_0"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Visitor Management System"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_hub_flow_e3624199c32d0f1413e8d60d05013161&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-18 15:35:28&lt;/sys_updated_on&gt;&lt;type&gt;flow&lt;/type&gt;&lt;updation_source/&gt;&lt;version&gt;2&lt;/version&gt;&lt;version_record&gt;c1af1c71c3a5035413e8d60d0501317c&lt;/version_record&gt;&lt;/sys_hub_flow&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=e3624199c32d0f1413e8d60d05013161"/&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=e3624199c32d0f1413e8d60d05013161"/&gt;&lt;sys_flow_record_trigger action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;condition table="u_visitor_management"&gt;^EQ&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/condition&gt;&lt;name/&gt;&lt;on_delete&gt;false&lt;/on_delete&gt;&lt;on_insert&gt;true&lt;/on_insert&gt;&lt;on_update&gt;false&lt;/on_update&gt;&lt;published_version/&gt;&lt;run_flow_in&gt;background&lt;/run_flow_in&gt;&lt;run_on_extended&gt;false&lt;/run_on_extended&gt;&lt;run_when_setting&gt;both&lt;/run_when_setting&gt;&lt;run_when_user_list/&gt;&lt;run_when_user_setting&gt;any&lt;/run_when_user_setting&gt;&lt;sys_class_name&gt;sys_flow_record_trigger&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-18 05:57:28&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;26abdee1c3a5cf1413e8d60d050131e0&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_overrides/&gt;&lt;sys_scope display_value="Visitor Management System"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-18 05:57:28&lt;/sys_updated_on&gt;&lt;table&gt;u_visitor_management&lt;/table&gt;&lt;trigger_definition/&gt;&lt;/sys_flow_record_trigger&gt;&lt;sys_trigger_runner_mapping action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;data&gt;{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}&lt;/data&gt;&lt;identifier&gt;e3624199c32d0f1413e8d60d05013161&lt;/identifier&gt;&lt;runner&gt;FDTriggerRunner&lt;/runner&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-18 05:57:28&lt;/sys_created_on&gt;&lt;sys_id&gt;6aabdee1c3a5cf1413e8d60d050131e1&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-18 05:57:28&lt;/sys_updated_on&gt;&lt;trigger display_value=""&gt;26abdee1c3a5cf1413e8d60d050131e0&lt;/trigger&gt;&lt;/sys_trigger_runner_mapping&gt;&lt;sys_trigger_runner_mapping action="delete_multiple" query="identifier=e3624199c32d0f1413e8d60d05013161^sys_idNOT IN6aabdee1c3a5cf1413e8d60d050131e1"/&gt;&lt;sys_hub_flow_stage action="delete_multiple" query="flow=e3624199c32d0f1413e8d60d05013161"/&gt;&lt;sys_flow_cat_variable_model action="delete_multiple" query="id=e3624199c32d0f1413e8d60d05013161^sys_idNOT INa7624199c32d0f1413e8d60d05013165"/&gt;&lt;sys_flow_cat_variable_model action="INSERT_OR_UPDATE"&gt;&lt;id&gt;e3624199c32d0f1413e8d60d05013161&lt;/id&gt;&lt;name&gt;Visitor Approval Process&lt;/name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-17 04:49:07&lt;/sys_created_on&gt;&lt;sys_id&gt;a7624199c32d0f1413e8d60d05013165&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-17 04:49:07&lt;/sys_updated_on&gt;&lt;/sys_flow_cat_variable_model&gt;&lt;sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=a7624199c32d0f1413e8d60d05013165"/&gt;&lt;sys_hub_flow_input action="delete_multiple" query="model=e3624199c32d0f1413e8d60d05013161^sys_idNOT IN1eb2011dc32d0f1413e8d60d05013144,ceb2011dc32d0f1413e8d60d05013101"/&gt;&lt;sys_hub_flow_input action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;array_denormalized&gt;false&lt;/array_denormalized&gt;&lt;attributes&gt;element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name&lt;/attributes&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label/&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;table_name&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;help/&gt;&lt;hint/&gt;&lt;internal_type display_value=""&gt;table_name&lt;/internal_type&gt;&lt;label&gt;Table Name&lt;/label&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;200&lt;/max_length&gt;&lt;model display_value="Visitor Approval Process"&gt;e3624199c32d0f1413e8d60d05013161&lt;/model&gt;&lt;model_id&gt;e3624199c32d0f1413e8d60d05013161&lt;/model_id&gt;&lt;model_table&gt;sys_hub_flow&lt;/model_table&gt;&lt;name&gt;var__m_sys_hub_flow_input_e3624199c32d0f1413e8d60d05013161&lt;/name&gt;&lt;next_element/&gt;&lt;order&gt;101&lt;/order&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;sizeclass/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_hub_flow_input&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-17 04:50:24&lt;/sys_created_on&gt;&lt;sys_id&gt;1eb2011dc32d0f1413e8d60d05013144&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Visitor Management System"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-17 06:27:57&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_hub_flow_input&gt;&lt;sys_hub_action_input_action_instance action="delete_multiple" query="action_input=1eb2011dc32d0f1413e8d60d05013144"/&gt;&lt;sys_hub_flow_input action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;array_denormalized&gt;false&lt;/array_denormalized&gt;&lt;attributes&gt;element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID&lt;/attributes&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label/&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent&gt;table_name&lt;/dependent&gt;&lt;dependent_on_field&gt;table_name&lt;/dependent_on_field&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;current&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;help/&gt;&lt;hint/&gt;&lt;internal_type display_value=""&gt;document_id&lt;/internal_type&gt;&lt;label&gt;Record&lt;/label&gt;&lt;mandatory&gt;true&lt;/mandatory&gt;&lt;max_length&gt;200&lt;/max_length&gt;&lt;model display_value="Visitor Approval Process"&gt;e3624199c32d0f1413e8d60d05013161&lt;/model&gt;&lt;model_id&gt;e3624199c32d0f1413e8d60d05013161&lt;/model_id&gt;&lt;model_table&gt;sys_hub_flow&lt;/model_table&gt;&lt;name&gt;var__m_sys_hub_flow_input_e3624199c32d0f1413e8d60d05013161&lt;/name&gt;&lt;next_element/&gt;&lt;order&gt;100&lt;/order&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;sizeclass/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_hub_flow_input&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-17 04:50:23&lt;/sys_created_on&gt;&lt;sys_id&gt;ceb2011dc32d0f1413e8d60d05013101&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Visitor Management System"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-17 06:27:57&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;true&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_hub_flow_input&gt;&lt;sys_hub_action_input_action_instance action="delete_multiple" query="action_input=ceb2011dc32d0f1413e8d60d05013101"/&gt;&lt;sys_hub_flow_output action="delete_multiple" query="model=e3624199c32d0f1413e8d60d05013161"/&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=e3624199c32d0f1413e8d60d05013161"/&gt;&lt;sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=e3624199c32d0f1413e8d60d05013161^sys_idNOT IN39b2cdd9c32d0f1413e8d60d050131f8"/&gt;&lt;sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;comment/&gt;&lt;display_text/&gt;&lt;flow display_value="Visitor Approval Process"&gt;e3624199c32d0f1413e8d60d05013161&lt;/flow&gt;&lt;generation_source/&gt;&lt;name&gt;Created&lt;/name&gt;&lt;published_version/&gt;&lt;remote_sys_id/&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-17 04:50:22&lt;/sys_created_on&gt;&lt;sys_id&gt;39b2cdd9c32d0f1413e8d60d050131f8&lt;/sys_id&gt;&lt;sys_mod_count&gt;6&lt;/sys_mod_count&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-18 05:58:38&lt;/sys_updated_on&gt;&lt;trigger_definition display_value="Created"&gt;798916a0c31322002841b63b12d3ae7c&lt;/trigger_definition&gt;&lt;trigger_inputs&gt;H4sIAAAAAAAA/9VZ227jNhD9FUFPLZACutiRnbdtkkUDbDeo490+BKlAiUObKC16JUqJN9h/L6mbZV0cO1K2zksQkzTnzNGZM6R8/6wz5AHTL/RLHmAqKA/0M50GAsIAsflmDXLKL6YiObdCAUaChxv9giAWwZlOQr6aw2rNkIBykIcYQv3CNIwzPUEshrtNdIPlZnKLAK12ttXzJXLsn+u/5CdMI7nb5uvOoL+kDIcQ6Bf3D2f6GoVyF6FiPNemqApzfo4QBmT4tmlblmFYk5HpndueaWEbgUfkhm2Zt0ATLSRUs4MnAQEGXKbeZCgEhG8Dth1YSoYzLlboKaLfZYCRoTYLgYBMxIdstvzo5pRkw/6SUx9u1ynCdEQgj+Xf8TmLV8HnLBFFJhAUM1GQKUfiSO4Ha4VawRBhrJ7i3ZI/zop4H2mQZpjjZdxHrPyEhAipFwuIFPkrjoFdbbfT5eRiAaFLg3UsFFuPKBCRK7iLMHYrPKqlEtOPNE/3W6xCZIjzzdw0vSw3uSryQ7oWH3xBk0JoP862Cg7jQH7BLZ9HU8cpbSV/n2gk4d4/66TgJt1SzpNP+ZazONC4fHDyj+bHoaRGaBkcuehmhRY5o+QOGPiiIgLyJap++pNGEQ0WFdRl0JSDRswynBSTVqSUxY56Bn8YsoibpCc1MmvFfHQlmyYhHhDLcFQdm4btEdNwjDEi2DYM36pUchNMJ0pRk8SbVPRx9RylYmQHSK9OcQ7eqFbDQTJKdjVYkKAkktvG5TDQzIGgWQpazf7so/yvlGU2fLWrzn2p1WyzKJzX+ibCCZLfwIfa4IEOSBh/lNb7CvfzkP/vIuRxgOt2pPbUaKBtV2i/5Pz9OqATEh7CfgC7K07JA7e0F8JFwWYA97OJ6U1hBIY0PVv6nTeeTj0fWYQ45w5YZs39tjBasb0L13tBbUmbXLscsFU4SZvejvC+HgAbPng0wP4OmAuz1f+yuffhdI9LCFwJNXSZ8rKG4S0YxVDMDVvtjdDJtr77VjyZTP2x6Ti+I28tsuLJCDxkjqwxmjrn9mRcq/gGlH0wRQszP+UuE22iFEiHG3zJpoa915yybCMQQrWj47t0IM+x6XdQFqTSKdVj0VJT4aH2mQe/3WzXaXcgG2B6oR2qXR+CQj1Y7W1heFwsG+cFGfp3Ob4TWp0zO1g5uStVTSTJbq69r1QwmoynxG63GDJts5gtmG6YJ3+8OLBCks5aaztnHCr4pLVuOg8Gr5BwTSbVE8OeI81QpJiDk2K9HSl272NUUYud98jXgH1HLSw9V/TpYyomuJxUzfuKa3JCk0E0SrT8TSJgzdtoYgmSUibPyzKgpqL3de1qF2lCKRX8c4FkJ/BGN5PDWn6AOr1GVZPCsDdgwA4aj+2O8/C0fgNuA/QC3pNvW0dXRdJWZHt713H71vds7V4Vye4q4sC+NGjW7c2pX9at7emlrPs3nn339xYUp99S5vkL1loLSRlx09rdKbv896p9ptVpWfXX1E+uOXGcseW4CY2o4K6R/xO6IXyLIb0h1xzsa7ZAm5ULjjM0n/hoakHHT5OGUTG0gpkaetFC0Db1fZaVcXeIY03+p18j++qTUCapdzNuIh6HKfrZ9eXt7Mr9+8P88o/rmTu7vpvPbi7n11cH6TdP9yMFhvOXGVS9kmvT9cN/LbHSklQfAAA=&lt;/trigger_inputs&gt;&lt;trigger_outputs/&gt;&lt;trigger_type&gt;record_create&lt;/trigger_type&gt;&lt;updation_source/&gt;&lt;/sys_hub_trigger_instance_v2&gt;&lt;sys_hub_action_instance_v2 action="delete_multiple" query="flow=e3624199c32d0f1413e8d60d05013161^sys_idNOT IN3f458ae5c3e1cf1413e8d60d0501316b"/&gt;&lt;sys_hub_action_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;action_type display_value="Send Email"&gt;c1806bf4a70323008299b39f087901cb&lt;/action_type&gt;&lt;action_type_parent display_value="Send Email"&gt;98c181d20b100300d97d8bf637673ab5&lt;/action_type_parent&gt;&lt;attributes/&gt;&lt;comment/&gt;&lt;compiled_snapshot&gt;c1806bf4a70323008299b39f087901cb&lt;/compiled_snapshot&gt;&lt;display_text/&gt;&lt;flow display_value="Visitor Approval Process"&gt;e3624199c32d0f1413e8d60d05013161&lt;/flow&gt;&lt;generation_source/&gt;&lt;order&gt;1&lt;/order&gt;&lt;parent_ui_id/&gt;&lt;sys_class_name&gt;sys_hub_action_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-18 04:19:48&lt;/sys_created_on&gt;&lt;sys_id&gt;3f458ae5c3e1cf1413e8d60d0501316b&lt;/sys_id&gt;&lt;sys_mod_count&gt;7&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Visitor Management System"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-18 05:57:26&lt;/sys_updated_on&gt;&lt;ui_id&gt;b0558c71-f0a7-4be9-9742-3d250bac0a60&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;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&lt;/values&gt;&lt;/sys_hub_action_instance_v2&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=3f458ae5c3e1cf1413e8d60d0501316b"/&gt;&lt;sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=e3624199c32d0f1413e8d60d05013161"/&gt;&lt;sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=e3624199c32d0f1413e8d60d05013161"/&gt;&lt;sys_hub_pill_compound action="delete_multiple" query="attached_to=e3624199c32d0f1413e8d60d05013161^sys_idNOT IN2fb64e29c3e1cf1413e8d60d050131df,6fb64e29c3e1cf1413e8d60d050131e0,a3b64e29c3e1cf1413e8d60d050131e1,e7b64e29c3e1cf1413e8d60d050131e1"/&gt;&lt;sys_hub_pill_compound action="INSERT_OR_UPDATE"&gt;&lt;attached_to&gt;e3624199c32d0f1413e8d60d05013161&lt;/attached_to&gt;&lt;extra_info/&gt;&lt;order&gt;0&lt;/order&gt;&lt;prescription&gt;{{Created_1.current}}&lt;/prescription&gt;&lt;source_ui_id/&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-18 04:26:04&lt;/sys_created_on&gt;&lt;sys_id&gt;2fb64e29c3e1cf1413e8d60d050131df&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Visitor Management System"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-18 04:26:04&lt;/sys_updated_on&gt;&lt;transform_compositions&gt;[]&lt;/transform_compositions&gt;&lt;transform_definition_id/&gt;&lt;ui_id&gt;c75424e8-94bb-47bf-9d2f-9ca3c992ddbd&lt;/ui_id&gt;&lt;/sys_hub_pill_compound&gt;&lt;sys_hub_pill_compound action="INSERT_OR_UPDATE"&gt;&lt;attached_to&gt;e3624199c32d0f1413e8d60d05013161&lt;/attached_to&gt;&lt;extra_info/&gt;&lt;order&gt;0&lt;/order&gt;&lt;prescription&gt;{{Created_1.current.company_name}}&lt;/prescription&gt;&lt;source_ui_id/&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-18 04:26:04&lt;/sys_created_on&gt;&lt;sys_id&gt;6fb64e29c3e1cf1413e8d60d050131e0&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Visitor Management System"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-18 04:26:04&lt;/sys_updated_on&gt;&lt;transform_compositions&gt;[]&lt;/transform_compositions&gt;&lt;transform_definition_id/&gt;&lt;ui_id&gt;556fc2b6-80ad-4884-880a-6a6c1b4ca332&lt;/ui_id&gt;&lt;/sys_hub_pill_compound&gt;&lt;sys_hub_pill_compound action="INSERT_OR_UPDATE"&gt;&lt;attached_to&gt;e3624199c32d0f1413e8d60d05013161&lt;/attached_to&gt;&lt;extra_info/&gt;&lt;order&gt;0&lt;/order&gt;&lt;prescription&gt;{{Created_1.current.visit_date}}&lt;/prescription&gt;&lt;source_ui_id/&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-18 04:26:04&lt;/sys_created_on&gt;&lt;sys_id&gt;a3b64e29c3e1cf1413e8d60d050131e1&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Visitor Management System"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-18 04:26:04&lt;/sys_updated_on&gt;&lt;transform_compositions&gt;[]&lt;/transform_compositions&gt;&lt;transform_definition_id/&gt;&lt;ui_id&gt;b92e86b1-1b26-443c-b17c-bbcccc3153ea&lt;/ui_id&gt;&lt;/sys_hub_pill_compound&gt;&lt;sys_hub_pill_compound action="INSERT_OR_UPDATE"&gt;&lt;attached_to&gt;e3624199c32d0f1413e8d60d05013161&lt;/attached_to&gt;&lt;extra_info/&gt;&lt;order&gt;0&lt;/order&gt;&lt;prescription&gt;{{Created_1.current.visitor_name}}&lt;/prescription&gt;&lt;source_ui_id/&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-18 04:26:04&lt;/sys_created_on&gt;&lt;sys_id&gt;e7b64e29c3e1cf1413e8d60d050131e1&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Visitor Management System"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-18 04:26:04&lt;/sys_updated_on&gt;&lt;transform_compositions&gt;[]&lt;/transform_compositions&gt;&lt;transform_definition_id/&gt;&lt;ui_id&gt;a3843321-6d16-4e7e-afae-e7da3b44f958&lt;/ui_id&gt;&lt;/sys_hub_pill_compound&gt;&lt;sys_hub_flow_variable action="delete_multiple" query="model=e3624199c32d0f1413e8d60d05013161"/&gt;&lt;sys_documentation action="INSERT_OR_UPDATE"&gt;&lt;element&gt;current&lt;/element&gt;&lt;help/&gt;&lt;hint/&gt;&lt;label&gt;Record&lt;/label&gt;&lt;language&gt;en&lt;/language&gt;&lt;name&gt;var__m_sys_hub_flow_input_e3624199c32d0f1413e8d60d05013161&lt;/name&gt;&lt;plural/&gt;&lt;sys_class_name&gt;sys_documentation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-17 04:50:24&lt;/sys_created_on&gt;&lt;sys_id&gt;1eb2011dc32d0f1413e8d60d0501313f&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package display_value="Visitor Management System" source="x_1877527_visito_0"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Visitor Management System"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-17 04:50:24&lt;/sys_updated_on&gt;&lt;url/&gt;&lt;url_target/&gt;&lt;/sys_documentation&gt;&lt;sys_documentation action="INSERT_OR_UPDATE"&gt;&lt;element&gt;table_name&lt;/element&gt;&lt;help/&gt;&lt;hint/&gt;&lt;label&gt;Table Name&lt;/label&gt;&lt;language&gt;en&lt;/language&gt;&lt;name&gt;var__m_sys_hub_flow_input_e3624199c32d0f1413e8d60d05013161&lt;/name&gt;&lt;plural/&gt;&lt;sys_class_name&gt;sys_documentation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-17 04:50:24&lt;/sys_created_on&gt;&lt;sys_id&gt;5ab2011dc32d0f1413e8d60d0501314b&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package display_value="Visitor Management System" source="x_1877527_visito_0"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Visitor Management System"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-17 04:50:24&lt;/sys_updated_on&gt;&lt;url/&gt;&lt;url_target/&gt;&lt;/sys_documentation&gt;&lt;sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_e3624199c32d0f1413e8d60d05013161"/&gt;&lt;sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_e3624199c32d0f1413e8d60d05013161"/&gt;&lt;sys_hub_flow_snapshot action="INSERT_OR_UPDATE"&gt;&lt;access&gt;public&lt;/access&gt;&lt;acls/&gt;&lt;active&gt;true&lt;/active&gt;&lt;annotation/&gt;&lt;attributes&gt;browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage&lt;/attributes&gt;&lt;authored_on_release_version&gt;28100&lt;/authored_on_release_version&gt;&lt;callable_by_client_api&gt;false&lt;/callable_by_client_api&gt;&lt;category/&gt;&lt;copied_from/&gt;&lt;copied_from_name/&gt;&lt;description&gt;This flow sends visitor requests for approval and updates the request status based on approval or rejection.&lt;/description&gt;&lt;flow_priority&gt;MEDIUM&lt;/flow_priority&gt;&lt;internal_name&gt;visitor_approval_process&lt;/internal_name&gt;&lt;label_cache&gt;[{"name":"Created_1.current.status","label":"Trigger - Record Created➛Visitor Request Record➛Status","reference":"","reference_display":"Status","type":"choice","base_type":"choice","parent_table_name":"x_1877527_visito_0_visitor_request","column_name":"status","choices":[{"label":"-- None --","used":false,"image":"","reference":false,"rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"used":false,"label":"Pending","image":"","reference":false,"rawLabel":"Pending","selected":false,"missing":false,"value":"pending","parameters":{"name":"x_1877527_visito_0_visitor_request","dependent_values":[""]}},{"used":false,"label":"Approved","image":"","reference":false,"rawLabel":"Approved","selected":false,"missing":false,"value":"approved","parameters":{"name":"x_1877527_visito_0_visitor_request","dependent_values":[""]}},{"used":false,"label":"Rejected","image":"","reference":false,"rawLabel":"Rejected","selected":false,"missing":false,"value":"rejected","parameters":{"name":"x_1877527_visito_0_visitor_request","dependent_values":[""]}},{"used":false,"label":"Checked-in","image":"","reference":false,"rawLabel":"Checked-in","selected":false,"missing":false,"value":"checked_in","parameters":{"name":"x_1877527_visito_0_visitor_request","dependent_values":[""]}},{"used":false,"label":"Checked-out","image":"","reference":false,"rawLabel":"Checked-out","selected":false,"missing":false,"value":"checked_out","parameters":{"name":"x_1877527_visito_0_visitor_request","dependent_values":[""]}}],"usedInstances":{"9374c07c-68ef-4a5a-8569-9527ca7169c5":["approval_reason"]}},{"name":"Created_1.current.meeting_with","label":"Trigger - Record Created➛Visitor Request Record➛Meeting With","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1877527_visito_0_visitor_request","column_name":"meeting_with","usedInstances":{}},{"name":"Created_1.current","label":"Trigger - Record Created➛Visitor Request Record","reference":"x_1877527_visito_0_visitor_request","reference_display":"Visitor Request","type":"reference","base_type":"reference","usedInstances":{"9374c07c-68ef-4a5a-8569-9527ca7169c5":["record","approval_reason"],"608f3616-10d8-46da-8701-1ddc3034093b":["record"],"b0558c71-f0a7-4be9-9742-3d250bac0a60":["record",null]},"attributes":{}},{"name":"Created_1.current.visit_date","label":"Trigger - Record Created➛Visitor Request Record➛Visit Date","reference":"","reference_display":"Visit Date","type":"string","base_type":"string","parent_table_name":"x_1877527_visito_0_visitor_request","column_name":"visit_date","usedInstances":{"b0558c71-f0a7-4be9-9742-3d250bac0a60":[null]}},{"name":"Created_1.current.company_name","label":"Trigger - Record Created➛Visitor Request Record➛Company Name","reference":"","reference_display":"Company Name","type":"string","base_type":"string","parent_table_name":"x_1877527_visito_0_visitor_request","column_name":"company_name","usedInstances":{"b0558c71-f0a7-4be9-9742-3d250bac0a60":[null]}},{"name":"Created_1.current.visitor_name","label":"Trigger - Record Created➛Visitor Request Record➛Visitor Name","reference":"","reference_display":"Visitor Name","type":"string","base_type":"string","parent_table_name":"x_1877527_visito_0_visitor_request","column_name":"visitor_name","usedInstances":{"b0558c71-f0a7-4be9-9742-3d250bac0a60":[null]}}]&lt;/label_cache&gt;&lt;master&gt;true&lt;/master&gt;&lt;name&gt;Visitor Approval Process&lt;/name&gt;&lt;natlang/&gt;&lt;outputs/&gt;&lt;parent_flow display_value="Visitor Approval Process"&gt;e3624199c32d0f1413e8d60d05013161&lt;/parent_flow&gt;&lt;remote_trigger_id/&gt;&lt;run_as&gt;user&lt;/run_as&gt;&lt;run_with_roles/&gt;&lt;sc_callable&gt;false&lt;/sc_callable&gt;&lt;status&gt;published&lt;/status&gt;&lt;sys_class_name&gt;sys_hub_flow_snapshot&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-17 06:33:43&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;375a5559c3ed0f1413e8d60d05013101&lt;/sys_id&gt;&lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_overrides/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Visitor Management System"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-18 05:57:28&lt;/sys_updated_on&gt;&lt;type&gt;flow&lt;/type&gt;&lt;version&gt;2&lt;/version&gt;&lt;/sys_hub_flow_snapshot&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=375a5559c3ed0f1413e8d60d05013101"/&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=375a5559c3ed0f1413e8d60d05013101"/&gt;&lt;sys_hub_flow_stage action="delete_multiple" query="flow=375a5559c3ed0f1413e8d60d05013101"/&gt;&lt;sys_flow_cat_variable_model action="delete_multiple" query="id=375a5559c3ed0f1413e8d60d05013101^sys_idNOT IN735a5559c3ed0f1413e8d60d05013103"/&gt;&lt;sys_flow_cat_variable_model action="INSERT_OR_UPDATE"&gt;&lt;id&gt;375a5559c3ed0f1413e8d60d05013101&lt;/id&gt;&lt;name&gt;Visitor Approval Process&lt;/name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-17 06:33:43&lt;/sys_created_on&gt;&lt;sys_id&gt;735a5559c3ed0f1413e8d60d05013103&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-17 06:33:43&lt;/sys_updated_on&gt;&lt;/sys_flow_cat_variable_model&gt;&lt;sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=735a5559c3ed0f1413e8d60d05013103"/&gt;&lt;sys_hub_flow_input action="delete_multiple" query="model=375a5559c3ed0f1413e8d60d05013101^sys_idNOT IN735a5559c3ed0f1413e8d60d05013123,ff5a5559c3ed0f1413e8d60d05013104"/&gt;&lt;sys_hub_flow_input action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;array_denormalized&gt;false&lt;/array_denormalized&gt;&lt;attributes&gt;element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name&lt;/attributes&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label/&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent/&gt;&lt;dependent_on_field/&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;table_name&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;help/&gt;&lt;hint/&gt;&lt;internal_type display_value=""&gt;table_name&lt;/internal_type&gt;&lt;label&gt;Table Name&lt;/label&gt;&lt;mandatory&gt;false&lt;/mandatory&gt;&lt;max_length&gt;200&lt;/max_length&gt;&lt;model display_value="Visitor Approval Process"&gt;375a5559c3ed0f1413e8d60d05013101&lt;/model&gt;&lt;model_id&gt;375a5559c3ed0f1413e8d60d05013101&lt;/model_id&gt;&lt;model_table&gt;sys_hub_flow_snapshot&lt;/model_table&gt;&lt;name&gt;var__m_sys_hub_flow_input_375a5559c3ed0f1413e8d60d05013101&lt;/name&gt;&lt;next_element/&gt;&lt;order&gt;101&lt;/order&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;sizeclass/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_hub_flow_input&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-17 06:33:43&lt;/sys_created_on&gt;&lt;sys_id&gt;735a5559c3ed0f1413e8d60d05013123&lt;/sys_id&gt;&lt;sys_mod_count&gt;5&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Visitor Management System"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-18 05:57:28&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;false&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_hub_flow_input&gt;&lt;sys_hub_action_input_action_instance action="delete_multiple" query="action_input=735a5559c3ed0f1413e8d60d05013123"/&gt;&lt;sys_hub_flow_input action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;array&gt;false&lt;/array&gt;&lt;array_denormalized&gt;false&lt;/array_denormalized&gt;&lt;attributes&gt;element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id&lt;/attributes&gt;&lt;audit&gt;false&lt;/audit&gt;&lt;calculation&gt;&lt;![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]&gt;&lt;/calculation&gt;&lt;choice/&gt;&lt;choice_field/&gt;&lt;choice_table/&gt;&lt;column_label/&gt;&lt;comments/&gt;&lt;create_roles/&gt;&lt;default_value/&gt;&lt;defaultsort/&gt;&lt;delete_roles/&gt;&lt;dependent&gt;table_name&lt;/dependent&gt;&lt;dependent_on_field&gt;table_name&lt;/dependent_on_field&gt;&lt;display&gt;false&lt;/display&gt;&lt;dynamic_creation&gt;false&lt;/dynamic_creation&gt;&lt;dynamic_creation_script/&gt;&lt;dynamic_default_value/&gt;&lt;dynamic_ref_qual/&gt;&lt;element&gt;current&lt;/element&gt;&lt;element_reference&gt;false&lt;/element_reference&gt;&lt;foreign_database/&gt;&lt;formula/&gt;&lt;function_definition/&gt;&lt;function_field&gt;false&lt;/function_field&gt;&lt;help/&gt;&lt;hint/&gt;&lt;internal_type display_value=""&gt;document_id&lt;/internal_type&gt;&lt;label&gt;Record&lt;/label&gt;&lt;mandatory&gt;true&lt;/mandatory&gt;&lt;max_length&gt;200&lt;/max_length&gt;&lt;model display_value="Visitor Approval Process"&gt;375a5559c3ed0f1413e8d60d05013101&lt;/model&gt;&lt;model_id&gt;375a5559c3ed0f1413e8d60d05013101&lt;/model_id&gt;&lt;model_table&gt;sys_hub_flow_snapshot&lt;/model_table&gt;&lt;name&gt;var__m_sys_hub_flow_input_375a5559c3ed0f1413e8d60d05013101&lt;/name&gt;&lt;next_element/&gt;&lt;order&gt;100&lt;/order&gt;&lt;primary&gt;false&lt;/primary&gt;&lt;read_only&gt;false&lt;/read_only&gt;&lt;read_roles/&gt;&lt;reference/&gt;&lt;reference_cascade_rule/&gt;&lt;reference_floats&gt;false&lt;/reference_floats&gt;&lt;reference_key/&gt;&lt;reference_qual/&gt;&lt;reference_qual_condition/&gt;&lt;reference_type/&gt;&lt;sizeclass/&gt;&lt;spell_check&gt;false&lt;/spell_check&gt;&lt;staged&gt;false&lt;/staged&gt;&lt;sys_class_name&gt;sys_hub_flow_input&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-17 06:33:43&lt;/sys_created_on&gt;&lt;sys_id&gt;ff5a5559c3ed0f1413e8d60d05013104&lt;/sys_id&gt;&lt;sys_mod_count&gt;5&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package/&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Visitor Management System"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-18 05:57:28&lt;/sys_updated_on&gt;&lt;table_reference&gt;false&lt;/table_reference&gt;&lt;text_index&gt;false&lt;/text_index&gt;&lt;unique&gt;false&lt;/unique&gt;&lt;use_dependent_field&gt;true&lt;/use_dependent_field&gt;&lt;use_dynamic_default&gt;false&lt;/use_dynamic_default&gt;&lt;use_reference_qualifier&gt;simple&lt;/use_reference_qualifier&gt;&lt;virtual&gt;false&lt;/virtual&gt;&lt;virtual_type&gt;script&lt;/virtual_type&gt;&lt;widget/&gt;&lt;write_roles/&gt;&lt;xml_view&gt;false&lt;/xml_view&gt;&lt;/sys_hub_flow_input&gt;&lt;sys_hub_action_input_action_instance action="delete_multiple" query="action_input=ff5a5559c3ed0f1413e8d60d05013104"/&gt;&lt;sys_hub_flow_output action="delete_multiple" query="model=375a5559c3ed0f1413e8d60d05013101"/&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=375a5559c3ed0f1413e8d60d05013101"/&gt;&lt;sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=375a5559c3ed0f1413e8d60d05013101^sys_idNOT IN375a5559c3ed0f1413e8d60d0501313a"/&gt;&lt;sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;comment/&gt;&lt;display_text/&gt;&lt;flow display_value="Visitor Approval Process"&gt;375a5559c3ed0f1413e8d60d05013101&lt;/flow&gt;&lt;generation_source/&gt;&lt;name&gt;Created&lt;/name&gt;&lt;published_version/&gt;&lt;remote_sys_id/&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-17 06:33:43&lt;/sys_created_on&gt;&lt;sys_id&gt;375a5559c3ed0f1413e8d60d0501313a&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-18 05:57:28&lt;/sys_updated_on&gt;&lt;trigger_definition display_value="Created"&gt;798916a0c31322002841b63b12d3ae7c&lt;/trigger_definition&gt;&lt;trigger_inputs&gt;H4sIAAAAAAAA/9VY227jNhD9FUFPLeACuthxnLdtkkUDbDeo7W0fglSgpKFNlKZciVLWu8i/d6ibZV0cO1a2zosBkdTM4dGZM6QfvuucuMD1K31OXA76QGdCQigIn2/WgMNSDTuCrNTcigifyCDc6FcyjGGg0zBYzWG15kTiYkp4hINB6EOoX5kDPSE8htkmuvMxEr6fhslj6vk0PsdOwiKGcR1MQBawAiFx2mcRBt78ma/K12g7a7wl434IQr96eBzoaxJiBqmyf69NMQXBox6ZWGB4tmlblmFYl0PTvbBd0/JtAoaBAet01CDLFla2+4WvEoQPfklFg7AQiH8v+KZcsUS+M3JW5GvEvmH0S0Oto4DYPcjmykcnJyUb9pYB8+B+LVkgspEMZzYZ8HglPmf4FZ1AScxlQSeOxBHGg7WCrEDkiOhsGTxNi4QfmUh3l0/ywCO8fCJShsyNJUSKcMo4Uu9k3ERBHKbop7fX99Mb568P8+vfbqfO9HY2n95dz29v9Od0X86/sYqYIcyxONl2nksNfGTA1QeMNpGDX3KgR17I1vKDJ1lSCO95sBXzdSB8lrLSELRXTEW7gi52v0/RhtGpaa+SsdD137d/NGWcDR6n24sLQnwgHbp1aUW31Z23QJMtJFR3t0/B+cghEh4axv8k4tyXXqvhVeADv9mG03FysUBVM7GOpWLriQgZOTJwiO87FR7VUsT0kqizvT2/qOAwFviCU36Ppo5T2kr+PrEI4T5gFRbcpCFxnn7KQ05joQX44fBH8+IQqZFa4Wv0boWmmiGmM+DgyYoI6Jeo+vQ7iyImFhXUZdKUg0bOMh2KSSu2lOWOTkz+2GcRN0lPamTWivnoSjZNSl2gljFWdWwatktNY2yMCPVtw/CsSiU3wXSilDVJvElFH1fPUSpGfoD06hTn4I1qNRwko2RXgwUJSiK5bVz3A83sCZqloNXszz7K/0pZZsM3u+rct7Weez/xE4Jv+Ifa4IEOSHnwhNb7CvdziffPIgxi4dftSMXUmNC2K7Sfcv5+7tEJaRDCfgC7K87JA7e0F8IlYtOD+9nUdCcwBANNz0a/c0eTiesRi9LxxRgss+Z+Wxit2N6F672gtqRNrl0O2CqcpE1vR3jfCQAbPng0wNMdMBdmq/9lc+/D6Z6WIByEGjpceVnD8Bac+VDM9VvtjdTJtr5PrXh6OfFG5njsjfHWghVPh+ASc2iNyGR8YV+OahXfgLIPpmxh5ofcZdQtVAHpcIMv2dR5Xc7fUrYRSKna0fFdWuA5Nn2HZEkqnVJ9Fi01lSDUPgfil7vtOm0G2ADTC21f7foQFOrDam8Lww3ksnFewNS/4vhOanXO7GDl7K5UNZEku3s9+UoFw8vRhNrtFkMnbRazBdMN8+yPFwdWSNJZa23njEMFn7TWTefB4BUSrsmkemLYc6TpixSzd1KstyPFPvkYVdRi5z3yNWDfUQtLzxWn9DGVE5yAVs37JtBwQsMkGqNa/k8i+Jq70eQSkFKO52VMqKnsp7p2tYs0oZQK/rFAshN4o5vhsJYfoM6vUdWk0O8NGPwxGY3sjvPwpH4DbgP0At6zb1tHV0XSVmR7e9dxcesxW7tXRbK7ijiwL/W66/bmdNquW9vTS7s+vfHsu7+3oDjTlvL4Hx7wHtFJHwAA&lt;/trigger_inputs&gt;&lt;trigger_outputs/&gt;&lt;trigger_type&gt;record_create&lt;/trigger_type&gt;&lt;updation_source/&gt;&lt;/sys_hub_trigger_instance_v2&gt;&lt;sys_hub_action_instance_v2 action="delete_multiple" query="flow=375a5559c3ed0f1413e8d60d05013101^sys_idNOT IN95c68aa9c3e1cf1413e8d60d05013147"/&gt;&lt;sys_hub_action_instance_v2 action="INSERT_OR_UPDATE"&gt;&lt;action_type display_value="Send Email"&gt;c1806bf4a70323008299b39f087901cb&lt;/action_type&gt;&lt;action_type_parent display_value="Send Email"&gt;98c181d20b100300d97d8bf637673ab5&lt;/action_type_parent&gt;&lt;attributes/&gt;&lt;comment/&gt;&lt;compiled_snapshot&gt;c1806bf4a70323008299b39f087901cb&lt;/compiled_snapshot&gt;&lt;display_text/&gt;&lt;flow display_value="Visitor Approval Process"&gt;375a5559c3ed0f1413e8d60d05013101&lt;/flow&gt;&lt;generation_source/&gt;&lt;order&gt;1&lt;/order&gt;&lt;parent_ui_id/&gt;&lt;sys_class_name&gt;sys_hub_action_instance_v2&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-18 04:26:11&lt;/sys_created_on&gt;&lt;sys_id&gt;95c68aa9c3e1cf1413e8d60d05013147&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Visitor Management System"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-18 04:26:53&lt;/sys_updated_on&gt;&lt;ui_id&gt;b0558c71-f0a7-4be9-9742-3d250bac0a60&lt;/ui_id&gt;&lt;updation_source/&gt;&lt;values&gt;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&lt;/values&gt;&lt;/sys_hub_action_instance_v2&gt;&lt;sys_hub_alias_mapping action="delete_multiple" query="source_id=95c68aa9c3e1cf1413e8d60d05013147"/&gt;&lt;sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=375a5559c3ed0f1413e8d60d05013101"/&gt;&lt;sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=375a5559c3ed0f1413e8d60d05013101"/&gt;&lt;sys_hub_pill_compound action="delete_multiple" query="attached_to=375a5559c3ed0f1413e8d60d05013101^sys_idNOT IN2dc68aa9c3e1cf1413e8d60d05013191,61c68aa9c3e1cf1413e8d60d05013192,a1c68aa9c3e1cf1413e8d60d05013191,e5c68aa9c3e1cf1413e8d60d05013191"/&gt;&lt;sys_hub_pill_compound action="INSERT_OR_UPDATE"&gt;&lt;attached_to&gt;375a5559c3ed0f1413e8d60d05013101&lt;/attached_to&gt;&lt;extra_info/&gt;&lt;order&gt;0&lt;/order&gt;&lt;prescription&gt;{{Created_1.current.visit_date}}&lt;/prescription&gt;&lt;source_ui_id/&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-18 04:26:12&lt;/sys_created_on&gt;&lt;sys_id&gt;2dc68aa9c3e1cf1413e8d60d05013191&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Visitor Management System"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-18 04:26:12&lt;/sys_updated_on&gt;&lt;transform_compositions&gt;[]&lt;/transform_compositions&gt;&lt;transform_definition_id/&gt;&lt;ui_id&gt;b92e86b1-1b26-443c-b17c-bbcccc3153ea&lt;/ui_id&gt;&lt;/sys_hub_pill_compound&gt;&lt;sys_hub_pill_compound action="INSERT_OR_UPDATE"&gt;&lt;attached_to&gt;375a5559c3ed0f1413e8d60d05013101&lt;/attached_to&gt;&lt;extra_info/&gt;&lt;order&gt;0&lt;/order&gt;&lt;prescription&gt;{{Created_1.current.visitor_name}}&lt;/prescription&gt;&lt;source_ui_id/&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-18 04:26:12&lt;/sys_created_on&gt;&lt;sys_id&gt;61c68aa9c3e1cf1413e8d60d05013192&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Visitor Management System"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-18 04:26:12&lt;/sys_updated_on&gt;&lt;transform_compositions&gt;[]&lt;/transform_compositions&gt;&lt;transform_definition_id/&gt;&lt;ui_id&gt;a3843321-6d16-4e7e-afae-e7da3b44f958&lt;/ui_id&gt;&lt;/sys_hub_pill_compound&gt;&lt;sys_hub_pill_compound action="INSERT_OR_UPDATE"&gt;&lt;attached_to&gt;375a5559c3ed0f1413e8d60d05013101&lt;/attached_to&gt;&lt;extra_info/&gt;&lt;order&gt;0&lt;/order&gt;&lt;prescription&gt;{{Created_1.current}}&lt;/prescription&gt;&lt;source_ui_id/&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-18 04:26:12&lt;/sys_created_on&gt;&lt;sys_id&gt;a1c68aa9c3e1cf1413e8d60d05013191&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Visitor Management System"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-18 04:26:12&lt;/sys_updated_on&gt;&lt;transform_compositions&gt;[]&lt;/transform_compositions&gt;&lt;transform_definition_id/&gt;&lt;ui_id&gt;c75424e8-94bb-47bf-9d2f-9ca3c992ddbd&lt;/ui_id&gt;&lt;/sys_hub_pill_compound&gt;&lt;sys_hub_pill_compound action="INSERT_OR_UPDATE"&gt;&lt;attached_to&gt;375a5559c3ed0f1413e8d60d05013101&lt;/attached_to&gt;&lt;extra_info/&gt;&lt;order&gt;0&lt;/order&gt;&lt;prescription&gt;{{Created_1.current.company_name}}&lt;/prescription&gt;&lt;source_ui_id/&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-18 04:26:12&lt;/sys_created_on&gt;&lt;sys_id&gt;e5c68aa9c3e1cf1413e8d60d05013191&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_scope display_value="Visitor Management System"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_scope&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-18 04:26:12&lt;/sys_updated_on&gt;&lt;transform_compositions&gt;[]&lt;/transform_compositions&gt;&lt;transform_definition_id/&gt;&lt;ui_id&gt;556fc2b6-80ad-4884-880a-6a6c1b4ca332&lt;/ui_id&gt;&lt;/sys_hub_pill_compound&gt;&lt;sys_hub_flow_variable action="delete_multiple" query="model=375a5559c3ed0f1413e8d60d05013101"/&gt;&lt;sys_documentation action="INSERT_OR_UPDATE"&gt;&lt;element&gt;table_name&lt;/element&gt;&lt;help/&gt;&lt;hint/&gt;&lt;label&gt;Table Name&lt;/label&gt;&lt;language&gt;en&lt;/language&gt;&lt;name&gt;var__m_sys_hub_flow_input_375a5559c3ed0f1413e8d60d05013101&lt;/name&gt;&lt;plural/&gt;&lt;sys_class_name&gt;sys_documentation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-17 06:33:43&lt;/sys_created_on&gt;&lt;sys_id&gt;335a5559c3ed0f1413e8d60d0501312a&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package display_value="Visitor Management System" source="x_1877527_visito_0"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Visitor Management System"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-17 06:33:43&lt;/sys_updated_on&gt;&lt;url/&gt;&lt;url_target/&gt;&lt;/sys_documentation&gt;&lt;sys_documentation action="INSERT_OR_UPDATE"&gt;&lt;element&gt;current&lt;/element&gt;&lt;help/&gt;&lt;hint/&gt;&lt;label&gt;Record&lt;/label&gt;&lt;language&gt;en&lt;/language&gt;&lt;name&gt;var__m_sys_hub_flow_input_375a5559c3ed0f1413e8d60d05013101&lt;/name&gt;&lt;plural/&gt;&lt;sys_class_name&gt;sys_documentation&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-17 06:33:43&lt;/sys_created_on&gt;&lt;sys_id&gt;3f5a5559c3ed0f1413e8d60d05013112&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package display_value="Visitor Management System" source="x_1877527_visito_0"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Visitor Management System"&gt;8ad4e6e4c32dc71413e8d60d050131e6&lt;/sys_scope&gt;&lt;sys_update_name/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-17 06:33:43&lt;/sys_updated_on&gt;&lt;url/&gt;&lt;url_target/&gt;&lt;/sys_documentation&gt;&lt;sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_375a5559c3ed0f1413e8d60d05013101"/&gt;&lt;sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_375a5559c3ed0f1413e8d60d05013101"/&gt;&lt;sys_hub_flow action="UPDATE"&gt;&lt;sys_id&gt;e3624199c32d0f1413e8d60d05013161&lt;/sys_id&gt;&lt;latest_snapshot&gt;375a5559c3ed0f1413e8d60d05013101&lt;/latest_snapshot&gt;&lt;compiler_build&gt;glide-zurich-07-01-2025__patch6-01-16-2026_02-02-2026_1554.zip&lt;/compiler_build&gt;&lt;version_record/&gt;&lt;/sys_hub_flow&gt;&lt;sys_flow_trigger_plan action="delete_multiple" query="plan_id=e3624199c32d0f1413e8d60d05013161^sys_idNOT IN775a5559c3ed0f1413e8d60d0501315d"/&gt;&lt;sys_flow_trigger_plan action="INSERT_OR_UPDATE"&gt;&lt;binding_strategy&gt;com.snc.process_flow.engine.binding.OncePerRecord&lt;/binding_strategy&gt;&lt;plan&gt;{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"775a5559c3ed0f1413e8d60d0501315d","name":"plan","plan_signature":null}}&lt;/plan&gt;&lt;plan_id&gt;e3624199c32d0f1413e8d60d05013161&lt;/plan_id&gt;&lt;snapshot&gt;375a5559c3ed0f1413e8d60d05013101&lt;/snapshot&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-06-17 06:33:44&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;775a5559c3ed0f1413e8d60d0501315d&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_overrides/&gt;&lt;sys_scope/&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-06-18 05:57:28&lt;/sys_updated_on&gt;&lt;trigger display_value=""&gt;26abdee1c3a5cf1413e8d60d050131e0&lt;/trigger&gt;&lt;/sys_flow_trigger_plan&gt;&lt;sys_flow_subflow_plan action="delete_multiple" query="plan_id=e3624199c32d0f1413e8d60d05013161"/&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-796501444</payload_hash>
+        <record_name>Visitor Approval Process</record_name>
+        <reverted_from/>
+        <source>c6d42ae4c32dc71413e8d60d0501312d</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 15:35:29</sys_created_on>
+        <sys_id>9dffd4b1c3a5035413e8d60d050131fc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19edb5f7dd40000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 15:35:29</sys_updated_on>
+        <type>Flow</type>
+        <update_guid>5dffd4b17ea503548df8c4b3bb568bfb</update_guid>
+        <update_guid_history>5dffd4b17ea503548df8c4b3bb568bfb:-796501444,1baf5c71cba50354b57cc7a889c182bd:1962024645,56fbda25d1a5cf14a3847d956af91eb8:953296147,7aab1225e7a5cf1415fb2c9fd51a282f:-1418442657,82abdee13ca5cf14652c48af708bff26:425122639,509bdae100a5cf14ab39aab09295bdd8:-2073790635,94f602e93ce1cf143cf524f29e3287a2:-230684809,b7e602e916e1cf14986c107e9916322d:-341916229,cbe6cea9e2e1cf149ac2a37534c88533:-1148799759,82c68aa9eae1cf145841a3ef7da8a4f0:1242518240,b8c64aa91ae1cf14be0f53ca483ad9c4:-681646896,de55cae501e1cf14a9b99ffc6a635ac5:1902386125,99454ae56de1cf145d36d51b1f0eda53:155872261,e32586e503e1cf145d5dd140eef13664:1755441647,806a5559b8ed0f1412c8e787b6508f98:1813423011,6f5a155993ed0f14f28c45b3d52744d4:-649303887,c25ad159d1ed0f146f73dfe8c7b019b3:-1139074219,4c0a591908ed0f14021cf63b02c7874b:-110653988,6f5915d562ed0f14367c545a57ae765d:-352673130,630999954aed0f14f3c240f4d3f77601:1355458331,7e83495d982d0f14421862260c6e1d9d:165362170,80d2c11d5f2d0f1402d2385a0cc8b22c:1557804819,d4c2411da22d0f14826676fba88aa52e:-214729365,ef6285d98e2d0f144675e1db4c9423b4:101471445</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 15:39:43</sys_created_on>
+        <sys_db_object display_value="" name="sys_hub_flow">sys_hub_flow</sys_db_object>
+        <sys_id>02b95cabd097424887e5d056178dcc24</sys_id>
+        <sys_metadata>e3624199c32d0f1413e8d60d05013161</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Visitor Approval Process</sys_name>
+        <sys_package display_value="Visitor Management System" source="x_1877527_visito_0">8ad4e6e4c32dc71413e8d60d050131e6</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_scope_delete display_value="">265c4efa7c0249809307f594f6536100</sys_scope_delete>
+        <sys_update_name>sys_hub_flow_e3624199c32d0f1413e8d60d05013161</sys_update_name>
+        <sys_update_version display_value="sys_hub_flow_e3624199c32d0f1413e8d60d05013161">9dffd4b1c3a5035413e8d60d050131fc</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 15:39:43</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

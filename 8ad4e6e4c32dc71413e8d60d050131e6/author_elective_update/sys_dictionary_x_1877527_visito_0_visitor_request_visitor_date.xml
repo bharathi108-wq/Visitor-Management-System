@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_dictionary action="DELETE" element="visitor_date" table="x_1877527_visito_0_visitor_request">
+        <active>true</active>
+        <array>false</array>
+        <attributes/>
+        <audit>false</audit>
+        <calculation/>
+        <choice>0</choice>
+        <choice_field/>
+        <choice_table/>
+        <column_label>visitor date</column_label>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>visitor_date</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <internal_type display_value="">glide_date_time</internal_type>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <name>x_1877527_visito_0_visitor_request</name>
+        <next_element/>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_dictionary</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 04:42:52</sys_created_on>
+        <sys_id>bd9a0aa1c325cf1413e8d60d05013124</sys_id>
+        <sys_name>visitor date</sys_name>
+        <sys_package display_value="Visitor Management System" source="x_1877527_visito_0">8ad4e6e4c32dc71413e8d60d050131e6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_update_name>sys_dictionary_x_1877527_visito_0_visitor_request_visitor_date</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 04:42:53</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_dictionary>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</application>
+        <file_path/>
+        <instance_id>066f6c0e1bde0290e84d2f8dee4bcb8e</instance_id>
+        <instance_name>dev272632</instance_name>
+        <name>sys_dictionary_x_1877527_visito_0_visitor_request_visitor_date</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="visitor_date" table="x_1877527_visito_0_visitor_request"><active>true</active><array>false</array><attributes/><audit>false</audit><calculation/><choice>0</choice><choice_field/><choice_table/><column_label>visitor date</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>visitor_date</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="">glide_date_time</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>x_1877527_visito_0_visitor_request</name><next_element/><primary>false</primary><read_only>false</read_only><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-18 04:42:52</sys_created_on><sys_id>bd9a0aa1c325cf1413e8d60d05013124</sys_id><sys_name>visitor date</sys_name><sys_package display_value="Visitor Management System" source="x_1877527_visito_0">8ad4e6e4c32dc71413e8d60d050131e6</sys_package><sys_policy/><sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope><sys_update_name>sys_dictionary_x_1877527_visito_0_visitor_request_visitor_date</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-18 04:42:53</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+        <payload_hash>-1198081999</payload_hash>
+        <record_name>Visitor Request.visitor date</record_name>
+        <reverted_from/>
+        <source>c6d42ae4c32dc71413e8d60d0501312d</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 04:42:53</sys_created_on>
+        <sys_id>469a0aa1c325cf1413e8d60d05013158</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ed90a07610000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 04:42:53</sys_updated_on>
+        <type>Dictionary</type>
+        <update_guid>069a0aa1bc25cf14563a443e9ae0b657</update_guid>
+        <update_guid_history>069a0aa1bc25cf14563a443e9ae0b657:-1198081999,b19a0aa13025cf148ecf872ec4bf9b49:-966085906</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-18 04:45:39</sys_created_on>
+        <sys_db_object display_value="" name="sys_dictionary">sys_dictionary</sys_db_object>
+        <sys_id>02cf115cd77247cc8fcef9dac28cd4c4</sys_id>
+        <sys_metadata>bd9a0aa1c325cf1413e8d60d05013124</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>visitor date</sys_name>
+        <sys_package display_value="Visitor Management System" source="x_1877527_visito_0">8ad4e6e4c32dc71413e8d60d050131e6</sys_package>
+        <sys_parent display_value="Visito 0 Visitor Request">2a36e2a8c32dc71413e8d60d050131ba</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Visitor Management System">8ad4e6e4c32dc71413e8d60d050131e6</sys_scope>
+        <sys_scope_delete display_value="">265c4efa7c0249809307f594f6536100</sys_scope_delete>
+        <sys_update_name>sys_dictionary_x_1877527_visito_0_visitor_request_visitor_date</sys_update_name>
+        <sys_update_version display_value="sys_dictionary_x_1877527_visito_0_visitor_request_visitor_date">469a0aa1c325cf1413e8d60d05013158</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-18 04:45:39</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
